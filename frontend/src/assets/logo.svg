@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="tf_bg" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="55%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#3730A3" />
+    </linearGradient>
+    <linearGradient id="tf_accent" x1="14" y1="15" x2="35" y2="33" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E0E7FF" />
+    </linearGradient>
+    <linearGradient id="tf_check" x1="15" y1="22" x2="34" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="13" fill="url(#tf_bg)" />
+  <rect
+    x="2.75"
+    y="2.75"
+    width="42.5"
+    height="42.5"
+    rx="12.25"
+    stroke="#FFFFFF"
+    stroke-opacity="0.18"
+    stroke-width="1.5"
+  />
+  <!-- Layered task card motif -->
+  <rect x="12" y="13" width="24" height="4.2" rx="2.1" fill="url(#tf_accent)" fill-opacity="0.45" />
+  <rect x="12" y="20.5" width="16" height="4.2" rx="2.1" fill="url(#tf_accent)" fill-opacity="0.72" />
+  <!-- Crisp completion checkmark & flow arc -->
+  <path
+    d="M13 30.5L18.5 35.5L35 19.5"
+    stroke="#FFFFFF"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="34.5" cy="14.5" r="3" fill="url(#tf_check)" />
+</svg>
